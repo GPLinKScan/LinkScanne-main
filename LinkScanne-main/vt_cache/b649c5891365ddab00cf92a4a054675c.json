@@ -1,0 +1,11 @@
+{
+  "vt_score": 0.06451612903225806,
+  "malicious_count": 6,
+  "total_engines": 93,
+  "cached": false,
+  "report_link": "https://www.virustotal.com/gui/url/15886952d64986294aceedbbdfd724cd4a5ae9c2e1a8a104e6bec343e6fa191a/detection/u-15886952d64986294aceedbbdfd724cd4a5ae9c2e1a8a104e6bec343e6fa191a-1778590553",
+  "status": "clean",
+  "message": "الرابط آمن",
+  "scan_date": "2026-05-12 12:55:53",
+  "cached_at": "2026-05-31T06:02:58.472668"
+}

@@ -1,0 +1,11 @@
+{
+  "vt_score": 0.13043478260869565,
+  "malicious_count": 12,
+  "total_engines": 92,
+  "cached": false,
+  "report_link": "https://www.virustotal.com/gui/url/18cbc0402ac1b6748a2c958af3c6c8a0ef1ea080c339f35cbd66dc563ec8fa57/detection/u-18cbc0402ac1b6748a2c958af3c6c8a0ef1ea080c339f35cbd66dc563ec8fa57-1780160667",
+  "status": "malicious",
+  "message": "تم اكتشاف الرابط كخبيث من قبل 12 محرك",
+  "scan_date": "2026-05-30 17:04:27",
+  "cached_at": "2026-05-30T10:34:37.209074"
+}
